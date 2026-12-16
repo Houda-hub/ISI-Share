@@ -1,0 +1,6 @@
+out/
+logs/
+storage/
+*.db
+sources.txt
+config.properties
